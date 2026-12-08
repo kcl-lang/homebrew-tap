@@ -7,22 +7,22 @@ class KclLspAT0 < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-darwin-amd64.tar.gz"
-      sha256 "586b7459e8a3e7bd15087c9d94c65ced35f7ec2adaa8583c4ab91bef733aee28"
+      sha256 "4869aac2a639bb2d30ab3a3cffce2d85af8e3463fb61106c8ce2cab8e9db177c"
     end
     if Hardware::CPU.arm?
       url "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-darwin-arm64.tar.gz"
-      sha256 "78b94d6722ed2f3a70188fa5236faf34fee34c917ae0ba3f7b62003b31e3a699"
+      sha256 "ef59bb315893bd17c0c1230ff7e20e8cec1a8259296bfcc207dc48d3fbfdd41c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-linux-amd64.tar.gz"
-      sha256 "1299e384dee9af5d58f345e5e2407035c3ec0d547cec4bc84f9ee0523f99abcc"
+      sha256 "076d7147a976f610ac02a4e7607742f2df96687b2490d8cc3386c8c20932a7b2"
     end
     if Hardware::CPU.arm?
       url "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-linux-arm64.tar.gz"
-      sha256 "e708ab49b5fdde16a117c6ac07378d8ede6314bd740127d6114be79d4c0c7101"
+      sha256 "14d6b6dbc29ca6759fea767aa02a1d3c35d3e9c645f09245e6a8d4f15ec6482e"
     end
   end
 
